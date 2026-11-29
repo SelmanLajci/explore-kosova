@@ -92,6 +92,8 @@ h3 { font-size: 1.75rem; font-weight: 700; }
 .section-head p { margin-top: 1rem; font-size: 1.15rem; }
 .see { font-size: .97rem; }
 .see strong { display: block; color: var(--pepper); }
+.see a { display: inline-block; padding: .15rem 0; text-underline-offset: 3px; }
+.see a:hover { color: var(--pine); }
 
 /* Cities */
 .cities li {
