@@ -103,8 +103,10 @@ h3 { font-size: 1.75rem; font-weight: 700; }
 /* Nature */
 .nature { background: var(--pine); color: var(--snow); }
 .nature .see strong { color: var(--sun); }
-.photo { margin: 0 0 1.5rem; }
-.photo img { display: block; width: 100%; height: auto; aspect-ratio: 2; object-fit: cover; }
+.nature-top { display: grid; grid-template-columns: 2fr 3fr; gap: 0 3rem; align-items: start; }
+.photo { margin: 0 0 2.5rem; }
+/* The whole photo always fits on one screen */
+.photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100svh - 16rem); }
 .photo figcaption { margin-top: .6rem; color: var(--mist); font-size: .9rem; }
 .nature :focus-visible { outline-color: var(--sun); }
 .parks { display: grid; grid-template-columns: 3fr 2fr; gap: 1.5rem; }
@@ -165,7 +167,7 @@ h3 { font-size: 1.75rem; font-weight: 700; }
   .site-nav.open { display: flex; }
   .site-nav a { padding: .7rem 0; }
   .facts { grid-template-columns: 1fr 1fr; }
-  .cities li, .parks, .nature-lists, .timeline li, .menu, .tips-grid { grid-template-columns: 1fr; }
+  .cities li, .nature-top, .parks, .nature-lists, .timeline li, .menu, .tips-grid { grid-template-columns: 1fr; }
   .timeline li { padding-left: 1.25rem; }
 }
 
