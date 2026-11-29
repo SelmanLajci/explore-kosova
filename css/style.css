@@ -103,6 +103,10 @@ h3 { font-size: 1.75rem; font-weight: 700; }
 /* Nature */
 .nature { background: var(--pine); color: var(--snow); }
 .nature .see strong { color: var(--sun); }
+.photo { margin: 0 0 1.5rem; }
+.photo img { display: block; width: 100%; height: auto; aspect-ratio: 2; object-fit: cover; }
+.photo figcaption { margin-top: .6rem; color: var(--mist); font-size: .9rem; }
+.nature :focus-visible { outline-color: var(--sun); }
 .parks { display: grid; grid-template-columns: 3fr 2fr; gap: 1.5rem; }
 .parks article { display: grid; gap: 1rem; align-content: end; padding: 9rem clamp(1.5rem, 3vw, 2.5rem) 2rem; }
 .parks article:first-child { background: linear-gradient(160deg, transparent 0 32%, #8a2f1a 32.2%), #1d4d40; }
